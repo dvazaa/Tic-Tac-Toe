@@ -297,5 +297,4 @@ def run_scenario_1(on_progress=None):
 # 7. PROGRAM UTAMA
 # ==========================================
 
-if __name__ == "__main__":
-    run_scenario_1()
+run_scenario_1()
