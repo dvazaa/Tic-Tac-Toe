@@ -64,7 +64,14 @@ def _read_csv(filename):
     if not os.path.exists(path):
         return []
     with open(path, mode="r", encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f))
+        return [
+            {
+                k.strip(): (v.strip() if isinstance(v, str) else v)
+                for k, v in row.items()
+                if k is not None
+            }
+            for row in csv.DictReader(f)
+        ]
 
 
 def _is_true(val):
