@@ -55,7 +55,7 @@ Tic-Tac-Toe/
 ## Prasyarat
 
 - **Python 3.x**
-- **Pygame** (diperlukan untuk menjalankan GUI dan Dashboard Eksperimen)
+- **Pygame** atau **Pygame-CE** (diperlukan untuk menjalankan GUI dan Dashboard Eksperimen)
 
 Instalasi dependensi:
 
@@ -63,7 +63,15 @@ Instalasi dependensi:
 pip install pygame
 ```
 
-> **Catatan:** Skrip di folder `experiments/` hanya menggunakan pustaka standar Python (`csv`, `os`, `sys`, `time`, `tracemalloc`, `random`, `statistics`) sehingga dapat dijalankan tanpa `pygame`.
+Atau menggunakan `pygame-ce` (disarankan jika menggunakan Python versi terbaru seperti 3.14+ atau mengalami error pada `pygame.font`):
+
+```bash
+pip install pygame-ce
+```
+
+> **Catatan:**
+> - Jangan menginstal `pygame` dan `pygame-ce` secara bersamaan dalam satu environment karena keduanya menggunakan nama modul `pygame`. Jika sebelumnya sudah menginstal `pygame`, hapus terlebih dahulu dengan `pip uninstall pygame`.
+> - Skrip di folder `experiments/` hanya menggunakan pustaka standar Python (`csv`, `os`, `sys`, `time`, `tracemalloc`, `random`, `statistics`) sehingga dapat dijalankan tanpa `pygame`.
 
 ---
 
