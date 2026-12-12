@@ -521,4 +521,5 @@ def run_scenario_3(on_progress=None):
     print("=" * 65)
 
 
-run_scenario_3()
+if __name__ == "__main__":
+    run_scenario_3()
